@@ -287,9 +287,7 @@ Build behavior is controlled through `makefile` variables:
 
 ## Author
 
-<a href="https://github.com/Hugolelis"><img src="https://github.com/Hugolelis.png?size=96" width="48" height="48" alt="Hugolelis" title="Hugolelis" /></a>
-
-**[Hugolelis](https://github.com/Hugolelis)** · [LinkedIn](https://www.linkedin.com/in/hugo-de-lelis-120922356/) · [Portfolio](https://hugolelis-dev.vercel.app/)
+<a href="https://github.com/Hugolelis"><img src="https://github.com/Hugolelis.png?size=144" width="72" height="72" alt="Hugolelis" title="Hugolelis" /></a>
 
 ---
 
